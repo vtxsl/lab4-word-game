@@ -1,3 +1,15 @@
+# [2.0.0](https://github.com/vtxsl/lab4-word-game/compare/v1.1.0...v2.0.0) (2026-11-30)
+
+
+### Features
+
+* another breaking change ([452186d](https://github.com/vtxsl/lab4-word-game/commit/452186d07e9836ece7dd3a49cb9fb9ee7c2fe36b))
+
+
+### BREAKING CHANGES
+
+* trust me bro
+
 # [1.1.0](https://github.com/vtxsl/lab4-word-game/compare/v1.0.1...v1.1.0) (2026-11-30)
 
 
