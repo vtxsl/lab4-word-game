@@ -39,7 +39,7 @@ def test_case_insensitivity():
     # now guess uppercase that is wrong
     guessed2, lives2 = update_game_state(secret, new_guessed, "X", new_lives)
     assert guessed2 == ["w", "x"]
-    assert lives2 == lives
+    assert lives2 == lives - 1
 
 
 def test_non_alpha_guess_still_counts():

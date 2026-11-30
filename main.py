@@ -50,4 +50,5 @@ def play_game():
 
         print(f"You lost! The word was: {word}")
 
-play_game()
+if __name__ == "__main__":
+    play_game()
