@@ -1,3 +1,10 @@
+# [1.1.0](https://github.com/vtxsl/lab4-word-game/compare/v1.0.1...v1.1.0) (2026-11-30)
+
+
+### Features
+
+* real feat added ([a0f5d91](https://github.com/vtxsl/lab4-word-game/commit/a0f5d919e2f522e51e887988cd6d207a21386719))
+
 ## [1.0.1](https://github.com/vtxsl/lab4-word-game/compare/v1.0.0...v1.0.1) (2026-11-30)
 
 
