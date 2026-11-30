@@ -1,3 +1,10 @@
+## [1.0.1](https://github.com/vtxsl/lab4-word-game/compare/v1.0.0...v1.0.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* real patched thing ([15749c4](https://github.com/vtxsl/lab4-word-game/commit/15749c486c1c2de52c0bffbaf1f353425b176f89))
+
 # 1.0.0 (2026-11-30)
 
 
